@@ -1,20 +1,20 @@
 {
-  "name": "flaky",
-  "package": "flaky",
-  "version": "1.0.0",
-  "title": "مكتبة flaky — مكتبة flaky للغة APL للغة APL",
-  "description": "مكتبة flaky للغة APL. كلمات عربية للغة APL تلف حزمة flaky.",
-  "entry": "flaky_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flaky"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flaky"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flaky"
+ "name": "flaky",
+ "package": "flaky",
+ "version": "1.0.0",
+ "title": "مكتبة flaky للغة APL",
+ "description": "مكتبة flaky للغة APL. كلمات عربية للغة APL تلف حزمة flaky.",
+ "entry": "flaky_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flaky"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flaky"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flaky"
 }
