@@ -3,7 +3,7 @@
  "package": "flaky",
  "version": "1.0.0",
  "title": "مكتبة flaky للغة APL",
- "description": "مكتبة flaky للغة APL. كلمات عربية للغة APL تلف حزمة flaky.",
+ "description": "إعادة تشغيل الاختبارات المتذبذبة بأسماء عربية: السمات الافتراضية وإضافة pytest.",
  "entry": "flaky_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
